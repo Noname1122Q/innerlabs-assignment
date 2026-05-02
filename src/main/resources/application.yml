@@ -16,7 +16,7 @@ spring:
         dialect: org.hibernate.dialect.MySQLDialect
 gemini:
   api:
-    key: AIzaSyAEbpC0A4XT9QhbRyh2Az_l-G0RVukZX2M
+    key: your-key
     url: https://generativelanguage.googleapis.com/v1beta
     model: gemini-2.5-flash-lite
     timeout-seconds: 30
